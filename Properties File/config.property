@@ -1,0 +1,12 @@
+
+ChromeDriver = ./ChromeDriverJars/chromedriver.exe
+EdgeDriver   = ./EdgeDriverJars/msedgedriver.exe
+FirefoxDriver= ./FirefoxDriverJars/geckodriver.exe
+
+baseUrl = https://auth.hollandandbarrett.com/u/login?
+
+Uname  = username
+Pword  = password
+SignInbtn = //button[normalize-space()='Sign In']
+
+FileLocation = ./Apache Test Data/Test data file.xlsx
